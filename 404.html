@@ -5,20 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found · Pride Dodgeball</title>
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#f44d60">
+  <meta name="theme-color" content="#1f45e0">
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preload" href="/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/anton-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/site.css">
 </head>
-<body class="hero on-coral not-found">
-  <div class="rainbow"></div>
-  <main id="main">
-    <div class="container page-intro">
-      <h1>Out of bounds!</h1>
+<body class="not-found on-blue court-bg">
+  <svg xmlns="http://www.w3.org/2000/svg" hidden><symbol id="mark" viewBox="-2 13.5 104 104"><g fill="none" stroke-width="6.5"><path d="M33.5 112A67 67 0 0 1 83.8 55" style="stroke:var(--r6)"/><path d="M27.2 112A73.2 73.2 0 0 1 82.3 49" style="stroke:var(--r5)"/><path d="M21 112A79.4 79.4 0 0 1 80.8 43" style="stroke:var(--r4)"/><path d="M14.8 112A85.6 85.6 0 0 1 79.3 36.9" style="stroke:var(--r3)"/><path d="M8.5 112A91.8 91.8 0 0 1 77.8 30.9" style="stroke:var(--r2)"/><path d="M2.3 112A98 98 0 0 1 76.3 24.9" style="stroke:var(--r1)"/></g><circle cx="80" cy="40" r="21" style="fill:var(--ball,#fff)"/><path d="M67 40A13 13 0 0 1 80 27" fill="none" stroke-width="4.5" stroke-linecap="round" style="stroke:var(--shine,#1f45e0)"/></symbol></svg>
+  <svg class="court-lines" viewBox="0 0 1280 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="4">
+      <rect x="24" y="24" width="1232" height="752"/>
+      <path d="M640 24v752"/>
+      <path d="M460 24v752M820 24v752" stroke-dasharray="20 16"/>
+    </g>
+  </svg>
+  <svg class="nf-ball" aria-hidden="true"><use href="#mark"/></svg>
+  <main id="main" class="container">
+    <div class="not-found-copy">
+      <p class="kicker label">Error 404</p>
+      <h1>Out of <span class="outline">bounds!</span></h1>
       <p>This page has been eliminated. The link might be wrong, or the page may have moved.</p>
-      <a class="btn btn-light" href="/">Back to the homepage</a>
+      <a class="btn" href="/">Back to the homepage</a>
     </div>
   </main>
 </body>
