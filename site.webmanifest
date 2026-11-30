@@ -1,6 +1,8 @@
 {
   "name": "Pride Dodgeball",
   "short_name": "Pride Dodgeball",
+  "description": "LGBTQIA+ inclusive dodgeball in London.",
+  "start_url": "/",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",
@@ -15,7 +17,7 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#ffffff",
-  "background_color": "#ffffff",
+  "theme_color": "#f44d60",
+  "background_color": "#f44d60",
   "display": "standalone"
 }
