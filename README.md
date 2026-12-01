@@ -31,6 +31,9 @@ and a ball flying with a rainbow trail.
   - `img/social-card.png`: the picture shown when the site is shared on WhatsApp, Facebook and so on (keep it 1200 × 630 if you replace it)
   - `img/banner-x.png`: the X header, 1500 × 500 (text kept clear of the profile picture in the bottom-left corner)
   - `img/banner-facebook.png`: the Facebook cover, 1640 × 624 (text kept inside the area phones show)
+- **Social posts:**
+  - `social/2027-return-portrait.png` and `social/2027-return-landscape.png`: "Back in 2027" posts
+    asking people to sign up to the newsletter, 1080 × 1350 for Instagram and 1600 × 900 for X and Facebook
 
 ## When sessions restart
 
